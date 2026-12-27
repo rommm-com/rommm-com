@@ -7,7 +7,7 @@ You can already play patches:
 | Patch | Console | Covers |
 |---|---|---|
 | [Bubbles, Rainbows and Sneakers](https://rommm.com/community/entries/4/bubbles-rainbows-and-sneakers/) | SNES | All eight worlds |
-| [World 1, Bubbles and Rainbows](https://rommm.com/community/entries/2/world-1-bubbles-and-rainbows/) | SNES | World 1, test version |
+| [World 1, Bubbles and Rainbows](https://rommm.com/community/entries/2/world-1-bubbles-and-rainbows/) | SNES | World 1, older test version |
 | [Bubbles, Rainbows and Sneakers](https://rommm.com/community/entries/3/bubbles-rainbows-and-sneakers/) | NES | All eight worlds |
 
 ## How to play one
